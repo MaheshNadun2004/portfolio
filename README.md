@@ -5,7 +5,7 @@ A responsive personal portfolio website built with HTML, CSS and JavaScript.
 ## 📸 Portfolio Preview
 
 <p align="center">
-  <img src="assets/images/Screenshot%20.png" alt="Mahesh Nadun Cybersecurity Portfolio Screenshot" width="100%">
+  <img src="assets/images/Screenshot%20.png" alt="Mahesh Nadun Cybersecurity Portfolio Screenshot" width="50%">
 </p>
 
 ## 🌐 Live Website
