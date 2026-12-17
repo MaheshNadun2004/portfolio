@@ -3,7 +3,7 @@
 A responsive personal portfolio website built with HTML, CSS and JavaScript.
 
 ## Live Website
-https://maheshnadun2004.github.io/v3/
+https://maheshnadun2004.github.io/portfolio/
 
 ## GitHub Repository
 https://github.com/MaheshNadun2004/portfolio
