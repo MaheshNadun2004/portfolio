@@ -6,7 +6,7 @@ A responsive personal portfolio website built with HTML, CSS and JavaScript.
 https://maheshnadun2004.github.io/v3/
 
 ## GitHub Repository
-https://github.com/MaheshNadun2004/v3
+https://github.com/MaheshNadun2004/portfolio
 
 ## Folder Structure
 
